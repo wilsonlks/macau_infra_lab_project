@@ -1,0 +1,46 @@
+# ==================== 系統與IDE ====================
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+*.bak
+
+# ==================== IDE / 編輯器 ====================
+.idea/
+.vscode/
+*.code-workspace
+
+# ==================== Python / 虛擬環境 ====================
+__pycache__/
+*.pyc
+*.pyo
+venv/
+env/
+.venv/
+
+# ==================== Docker ====================
+.dockerignore
+Dockerfile.*
+.docker/
+__pycache__/
+*.dockerignore
+
+# ==================== 敏感資訊（最重要！） ====================
+*.pem
+*.key
+*.crt
+id_rsa*
+id_ed25519*
+*.pub
+.env
+.env.*
+credentials.json
+config.json
+
+# ==================== 其他 ====================
+nohup.out
+*.tfstate
+.terraform/
+node_modules/
+dist/
+build/
