@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>澳門酒店監控平台</title>
+    <style>
+        body { 
+            font-family: Arial, sans-serif; 
+            text-align: center; 
+            margin-top: 50px; 
+            background: #f0f8ff; 
+        }
+        h1 { color: #2c3e50; }
+        .time { color: #e74c3c; font-size: 18px; }
+    </style>
+</head>
+<body>
+    <h1>🏨 澳門酒店房間狀態監控平台</h1>
+    <p class="time">目前伺服器時間：<span id="display-datetime"></span></p>
+    <hr>
+    <h2>今日整體入住率：99%</h2>
+    <p>VIP 套房已滿 | 標準房剩餘 10 間 | 海景房剩餘 12 間</p>
+    <p><em>這是使用 Docker Bind Mount + VS Code 即時更新的網頁</em></p>
+
+
+<script>
+    const display = document.getElementById('display-datetime');
+    display.innerText = new Date().toLocaleString();
+
+  </script>
+</body>
+</html>
+
